@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="quiz">
+<section id="start" class="screen active">
+<h1>Web Development Quiz</h1>
+<p>10 questions · 15 seconds each</p>
+<select id="topic">
+<option value="all">All Topics</option>
+<option value="HTML">HTML</option>
+<option value="CSS">CSS</option>
+<option value="JavaScript">JavaScript</option>
+</select>
+<button id="startBtn">Start Quiz</button>
+</section>
+<section id="game" class="screen">
+<div class="top">
+<span id="progress"></span>
+<span id="timer"></span>
+</div>
+<div class="bar"><div id="fill"></div></div>
+<h2 id="question"></h2>
+<div id="options"></div>
+<button id="next" disabled>Next</button>
+</section>
+<section id="result" class="screen">
+<h1>Quiz Complete</h1>
+<p id="score"></p>
+<p id="best"></p>
+<button id="restart">Play Again</button>
+</section>
+</main>
+<script src="questions.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
